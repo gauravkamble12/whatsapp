@@ -1,0 +1,102 @@
+.message-input-container-new {
+    padding: 10px 16px;
+    background: var(--white);
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    position: relative;
+}
+
+.input-actions-new {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.action-icon-new {
+    color: var(--text-secondary);
+}
+
+.attach-wrapper-new {
+    position: relative;
+}
+
+.attach-menu-new {
+    position: absolute;
+    bottom: 50px;
+    left: 0;
+    background: white;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+    border-radius: var(--radius-md);
+    padding: 8px;
+    width: 200px;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    z-index: 100;
+}
+
+.menu-item-new {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 10px 12px;
+    border-radius: var(--radius-sm);
+    transition: background 0.2s;
+}
+
+.menu-item-new:hover {
+    background: var(--active-item);
+}
+
+.menu-item-new span {
+    font-size: 14px;
+    color: var(--text-primary);
+}
+
+.input-field-wrapper-new {
+    flex: 1;
+}
+
+.input-field-wrapper-new input {
+    width: 100%;
+    background: none;
+    border: none;
+    outline: none;
+    font-size: 16px;
+    color: var(--text-primary);
+    padding: 8px 0;
+}
+
+.send-btn-new {
+    width: 40px;
+    height: 40px;
+    background: var(--primary-blue);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 2px 8px rgba(64, 167, 227, 0.3);
+}
+
+.emoji-picker-container-new {
+    position: absolute;
+    bottom: 70px;
+    left: 16px;
+    z-index: 100;
+}
+
+@media (max-width: 768px) {
+    .message-input-container-new {
+        padding: 8px 12px;
+        gap: 8px;
+    }
+
+    .input-actions-new {
+        gap: 12px;
+    }
+
+    .input-field-wrapper-new input {
+        font-size: 15px;
+    }
+}

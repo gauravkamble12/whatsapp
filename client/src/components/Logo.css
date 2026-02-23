@@ -1,0 +1,63 @@
+.gk-logo-css {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+}
+
+.gk-logo-css.small {
+    margin-bottom: 0;
+    gap: 0;
+    transform: scale(0.3);
+    width: 30px;
+    height: 30px;
+}
+
+.gk-logo-css .bubble {
+    width: 120px;
+    height: 120px;
+    background: linear-gradient(135deg, #4cd964 0%, #40a7e3 100%);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    box-shadow: 0 8px 24px rgba(64, 167, 227, 0.3);
+}
+
+.gk-logo-css .gk-text {
+    color: white;
+    font-size: 50px;
+    font-weight: 800;
+    letter-spacing: -2px;
+}
+
+.gk-logo-css .tail {
+    position: absolute;
+    bottom: 5px;
+    left: 20px;
+    width: 25px;
+    height: 25px;
+    background: #40a7e3;
+    clip-path: polygon(100% 0, 0 0, 100% 100%);
+    transform: rotate(-15deg);
+}
+
+.gk-brand {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.gk-msg {
+    font-size: 32px;
+    font-weight: 700;
+    color: #004d7a;
+    line-height: 1;
+}
+
+.wa-msg {
+    font-size: 24px;
+    font-weight: 500;
+    color: #40a7e3;
+}

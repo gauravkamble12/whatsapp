@@ -1,0 +1,133 @@
+.modal-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0, 0, 0, 0.4);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 2000;
+    backdrop-filter: blur(4px);
+}
+
+.add-friend-modal {
+    background: var(--white);
+    width: 90%;
+    max-width: 450px;
+    border-radius: var(--radius-lg);
+    padding: 24px;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+}
+
+.modal-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.modal-header h2 {
+    font-size: 1.25rem;
+    font-weight: 600;
+}
+
+.search-box-modal {
+    display: flex;
+    align-items: center;
+    background: var(--chat-bg);
+    padding: 10px 16px;
+    border-radius: var(--radius-md);
+    margin-bottom: 20px;
+}
+
+.search-box-modal input {
+    border: none;
+    background: transparent;
+    margin-left: 10px;
+    width: 100%;
+    outline: none;
+    font-size: 0.95rem;
+}
+
+.users-list-modal {
+    max-height: 400px;
+    overflow-y: auto;
+}
+
+.user-item-modal {
+    display: flex;
+    align-items: center;
+    padding: 12px;
+    border-radius: var(--radius-md);
+    transition: background 0.2s;
+}
+
+.user-item-modal:hover {
+    background: var(--active-item);
+}
+
+.avatar-modal {
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-right: 12px;
+}
+
+.user-info-modal {
+    flex: 1;
+}
+
+.user-info-modal h4 {
+    font-size: 0.95rem;
+    font-weight: 500;
+}
+
+.add-btn {
+    background: var(--primary-blue);
+    color: white;
+    border: none;
+    padding: 8px 16px;
+    border-radius: 20px;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 0.85rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: transform 0.1s;
+}
+
+.add-btn:active {
+    transform: scale(0.95);
+}
+
+.status-btn.pending {
+    background: #f0f0f0;
+    color: #888;
+    border: none;
+    padding: 8px 16px;
+    border-radius: 20px;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 0.85rem;
+    font-weight: 500;
+}
+
+.no-users {
+    text-align: center;
+    color: var(--text-secondary);
+    padding-top: 20px;
+}
+
+.no-users-hint {
+    text-align: center;
+    color: var(--primary-blue);
+    font-size: 0.85rem;
+    margin-top: 8px;
+    padding-bottom: 20px;
+    opacity: 0.8;
+}

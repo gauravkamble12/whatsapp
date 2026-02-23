@@ -1,0 +1,171 @@
+.chat-app {
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    overflow: hidden;
+    background-color: var(--secondary-bg);
+}
+
+.sidebar-section {
+    width: 380px;
+    height: 100%;
+    border-right: 1px solid var(--border-color);
+    background: var(--sidebar-bg);
+    flex-shrink: 0;
+    z-index: 10;
+}
+
+.chat-section {
+    flex: 1;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    background: var(--chat-bg);
+    position: relative;
+    overflow: hidden;
+}
+
+.chat-main {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    width: 100%;
+    overflow: hidden;
+}
+
+.chat-content {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    width: 100%;
+    overflow: hidden;
+}
+
+.welcome-screen {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100%;
+    background: var(--chat-bg);
+}
+
+.welcome-content {
+    text-align: center;
+}
+
+.welcome-content p {
+    color: var(--text-secondary);
+}
+
+/* Redesign Calling UI */
+.call-notification {
+    position: fixed;
+    top: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: white;
+    box-shadow: var(--shadow);
+    padding: 16px;
+    border-radius: var(--radius-md);
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    z-index: 2000;
+    width: 90%;
+    max-width: 320px;
+}
+
+.active-call-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    background: #000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 3000;
+}
+
+.active-call-content {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+}
+
+.video-container {
+    flex: 1;
+    position: relative;
+    background: #1c1c1c;
+}
+
+.remote-video {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.local-video {
+    position: absolute;
+    bottom: 24px;
+    right: 24px;
+    width: 120px;
+    height: 160px;
+    border-radius: var(--radius-sm);
+    object-fit: cover;
+    z-index: 10;
+    border: 2px solid var(--primary-blue);
+    background: #2c2c2e;
+}
+
+.call-footer {
+    padding: 32px;
+    background: #1c1c1c;
+    text-align: center;
+    color: white;
+}
+
+.call-footer button {
+    margin-top: 16px;
+}
+
+/* Responsiveness */
+@media (max-width: 768px) {
+    .chat-app {
+        position: relative;
+        width: 100%;
+        overflow-x: hidden;
+    }
+
+    .sidebar-section {
+        width: 100%;
+        position: absolute;
+        top: 0;
+        left: 0;
+        transition: transform 0.35s cubic-bezier(0.4, 0, 0.2, 1);
+        z-index: 10;
+    }
+
+    .chat-section {
+        width: 100%;
+        position: absolute;
+        top: 0;
+        left: 0;
+        transform: translateX(100%);
+        transition: transform 0.35s cubic-bezier(0.4, 0, 0.2, 1);
+        z-index: 20;
+    }
+
+    .mobile-chat-active .sidebar-section {
+        transform: translateX(-30%);
+        /* Parallax effect */
+    }
+
+    .mobile-chat-active .chat-section {
+        transform: translateX(0);
+    }
+}
